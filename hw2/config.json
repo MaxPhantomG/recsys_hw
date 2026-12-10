@@ -1,0 +1,17 @@
+{
+ "seed": 42,
+ "data_dir": "data",
+ "n_users": 20000,
+ "min_item_users": 5,
+ "hist_frac": 0.6,
+ "attr_frac": 0.25,
+ "i2i_k": 50,
+ "als_dim": 32,
+ "als_iters": 8,
+ "lsa_dim": 64,
+ "rel_quantile": 0.7,
+ "rel_keep": 0.5,
+ "M": 30,
+ "K": 10,
+ "max_text": 3000
+}
