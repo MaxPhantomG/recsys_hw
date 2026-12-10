@@ -5,7 +5,7 @@
 
 # Данные
 
-Архив Дзена: _вставьте ссылку_. Положите `user_ratings.gz` (userId, trainRatings, testRatings) и `item_meta.gz` (itemId, title, content) в `data/`.
+[Архив Дзена](https://www.dropbox.com/scl/fi/8rm667v3e6pfcyptjkdpb/zen_dataset.tar.gz?e=2&rlkey=5yt0i7ha7ma0shq2mez33hz1x&dl=0). Положите `user_ratings.gz` (userId, trainRatings, testRatings) и `item_meta.gz` (itemId, title, content) в `data/`.
 
 # Запуск:
 ```
